@@ -37,7 +37,7 @@ function setupSentenceControls(){
 }
 
 
-const V7_KEY = 'SAT_DAY10_V8_MISTAKE_REVIEW_STATE';
+const V7_KEY = 'SAT_DAY10_CLEAN_V8_MISTAKE_REVIEW_STATE';
 const QUIZ_ANSWERS = ['B', 'C', 'B', 'A', 'A', 'C', 'B', 'A'];
 const FILL_ANSWERS = ['contravene', 'contrite', 'convene', 'copious', 'cordial', 'contusion', 'counteract', 'construe', 'consolation', 'consign'];
 const READING_ANSWERS = ['convene', 'convoluted', 'cordial', 'copious', 'corroborate', 'contentious', 'covert'];
@@ -48,7 +48,7 @@ function savePracticeState(state) { localStorage.setItem(V7_KEY, JSON.stringify(
 let practiceState = loadPracticeState();
 
 /* ==============================
-   Day 10 Ultimate V8 自动错题本 + 复习功能
+   Day 10 Ultimate V8 CLEAN 自动错题本 + 复习功能
    ============================== */
 function getWordCard(word){ return document.querySelector(`.word-card[data-word="${CSS.escape(word)}"]`); }
 function getWordInfo(word){
@@ -114,7 +114,7 @@ function resetPractice() { const ok=confirm('确定要清除 Day10 本机做题�
 function applyPracticeMode(mode) { if(mode!=='review') exitMistakeReview(); const map={words:'#words', quiz:'#quiz', fill:'#fill', reading:'#reading', review:'#words'}; ['#words','#quiz','#fill','#reading'].forEach(sel=>{ const el=document.querySelector(sel); if(!el) return; if(mode==='all'||map[mode]===sel) el.classList.remove('hidden-section'); else el.classList.add('hidden-section'); }); if(mode!=='all'&&map[mode]) document.querySelector(map[mode])?.scrollIntoView({behavior:'smooth',block:'start'}); }
 
 
-const REVIEW_KEY = 'SAT_DAY10_V8_SELF_REVIEW_STATE';
+const REVIEW_KEY = 'SAT_DAY10_CLEAN_V8_SELF_REVIEW_STATE';
 function loadSelfReview(){
   try{return JSON.parse(localStorage.getItem(REVIEW_KEY))||{};}catch(e){return {};}
 }

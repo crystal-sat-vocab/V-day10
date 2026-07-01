@@ -1,11 +1,9 @@
-# SAT Day10 Ultimate V8 FINAL 根目录直传版
+# SAT Day10 Ultimate V8 CLEAN FINAL 根目录直传 最新Word重建版
 
 本包根据最新上传的《SAT高频1000词_第10天.docx》重新生成。
 
-## 版本确认
-
-页面顶部会显示：
-Day 10 词汇学习包 262–290 · V8自动错题本 · 复习功能 · 根目录直传最终版
+强版本标记：
+DAY10_V8_CLEAN_REBUILD_FROM_LATEST_WORD_20260701_NO_OLD_FILES
 
 词表为：
 consign, consolation, consonant ... covert
@@ -18,19 +16,5 @@ consign, consolation, consonant ... covert
 - app.js
 - README.md
 
-请把这 4 个文件直接上传到 GitHub Pages 仓库根目录，覆盖旧文件。
+只上传这 4 个文件到 GitHub 仓库根目录。
 不要上传外层文件夹。
-
-## 功能
-
-- 美式标准读音
-- 例句朗读
-- 例句暂停 / 继续 / 停止
-- 选择题刷题留痕
-- 填空题输入答案
-- 阅读找词输入答案
-- 自动错题本
-- 错题词复习功能
-- 整洁版自我复盘小栏
-- 本机自动保存
-- 一键清除记录
